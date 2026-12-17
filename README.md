@@ -5,13 +5,13 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 17 | 4 | 12 | 1 |
+| 18 | 5 | 12 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 3 days | 7 |
+| 1 days | 3 days | 8 |
 
 | Date | Problems |
 | --- | ---: |
@@ -22,21 +22,22 @@
 | 2026-11-07 | 1 |
 | 2026-11-10 | 1 |
 | 2026-12-16 | 1 |
+| 2026-12-18 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| String | 8 | 47% |
-| Array | 7 | 41% |
-| Hash Table | 5 | 29% |
-| Math | 5 | 29% |
-| Two Pointers | 5 | 29% |
-| Sorting | 3 | 18% |
+| String | 9 | 50% |
+| Array | 7 | 39% |
+| Hash Table | 5 | 28% |
+| Math | 5 | 28% |
+| Two Pointers | 5 | 28% |
+| Sorting | 3 | 17% |
 | Backtracking | 1 | 6% |
 | Binary Search | 1 | 6% |
+| Bracket Sequences | 1 | 6% |
 | Divide and Conquer | 1 | 6% |
-| Dynamic Programming | 1 | 6% |
 
 ## Topics
 
@@ -45,6 +46,7 @@
 | [Array](Topics/array/) | 7 |
 | [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Search](Topics/binary-search/) | 1 |
+| [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
@@ -55,7 +57,8 @@
 | [Recursion](Topics/recursion/) | 1 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 3 |
-| [String](Topics/string/) | 8 |
+| [Stack](Topics/stack/) | 1 |
+| [String](Topics/string/) | 9 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 5 |
 <!---LeetHub Summary End-->
