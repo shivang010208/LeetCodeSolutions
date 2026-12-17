@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-17T20:41:33.667Z",
+  "updatedAt": "2026-12-17T20:48:33.751Z",
   "problems": [
     {
       "frontendId": "15",
@@ -84,6 +84,14 @@
           "path": "0047-permutations-ii/0047-permutations-ii.py",
           "sha": "1ee3d328fee7c2b68c8471530165b310071ad649",
           "lastSyncedAt": "2026-12-17T20:41:33.667Z"
+        },
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0047-permutations-ii.py",
+          "path": "0047-permutations-ii/0047-permutations-ii.py",
+          "sha": "1ee3d328fee7c2b68c8471530165b310071ad649",
+          "lastSyncedAt": "2026-12-17T20:48:33.751Z"
         }
       ]
     }
