@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 23 | 8 | 14 | 1 |
+| 24 | 9 | 14 | 1 |
 
 ## Activity
 
@@ -22,21 +22,21 @@
 | 2026-11-07 | 1 |
 | 2026-11-10 | 1 |
 | 2026-12-16 | 1 |
-| 2026-12-18 | 6 |
+| 2026-12-18 | 7 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 11 | 48% |
-| String | 9 | 39% |
-| Two Pointers | 7 | 30% |
-| Hash Table | 5 | 22% |
-| Math | 5 | 22% |
+| Array | 11 | 46% |
+| String | 10 | 42% |
+| Two Pointers | 8 | 33% |
+| Hash Table | 5 | 21% |
+| Math | 5 | 21% |
 | Sorting | 4 | 17% |
 | Backtracking | 3 | 13% |
-| Linked List | 2 | 9% |
-| Recursion | 2 | 9% |
+| Linked List | 2 | 8% |
+| Recursion | 2 | 8% |
 | Binary Search | 1 | 4% |
 
 ## Topics
@@ -46,11 +46,13 @@
 | [Array](Topics/array/) | 11 |
 | [Backtracking](Topics/backtracking/) | 3 |
 | [Binary Search](Topics/binary-search/) | 1 |
+| [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
 | [Hash Table](Topics/hash-table/) | 5 |
+| [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 2 |
 | [Manacher](Topics/manacher/) | 1 |
 | [Math](Topics/math/) | 5 |
@@ -58,7 +60,9 @@
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 4 |
 | [Stack](Topics/stack/) | 1 |
-| [String](Topics/string/) | 9 |
+| [String](Topics/string/) | 10 |
+| [String Matching](Topics/string-matching/) | 1 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 7 |
+| [Two Pointers](Topics/two-pointers/) | 8 |
+| [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
