@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 24 | 9 | 14 | 1 |
+| 25 | 9 | 15 | 1 |
 
 ## Activity
 
@@ -22,19 +22,19 @@
 | 2026-11-07 | 1 |
 | 2026-11-10 | 1 |
 | 2026-12-16 | 1 |
-| 2026-12-18 | 7 |
+| 2026-12-18 | 8 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 11 | 46% |
-| String | 10 | 42% |
-| Two Pointers | 8 | 33% |
-| Hash Table | 5 | 21% |
-| Math | 5 | 21% |
-| Sorting | 4 | 17% |
-| Backtracking | 3 | 13% |
+| Array | 11 | 44% |
+| String | 10 | 40% |
+| Two Pointers | 8 | 32% |
+| Math | 6 | 24% |
+| Hash Table | 5 | 20% |
+| Sorting | 4 | 16% |
+| Backtracking | 3 | 12% |
 | Linked List | 2 | 8% |
 | Recursion | 2 | 8% |
 | Binary Search | 1 | 4% |
@@ -46,6 +46,7 @@
 | [Array](Topics/array/) | 11 |
 | [Backtracking](Topics/backtracking/) | 3 |
 | [Binary Search](Topics/binary-search/) | 1 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
@@ -55,7 +56,7 @@
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 2 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 5 |
+| [Math](Topics/math/) | 6 |
 | [Recursion](Topics/recursion/) | 2 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 4 |
