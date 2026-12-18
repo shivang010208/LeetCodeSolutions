@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 21 | 6 | 14 | 1 |
+| 22 | 7 | 14 | 1 |
 
 ## Activity
 
@@ -22,28 +22,28 @@
 | 2026-11-07 | 1 |
 | 2026-11-10 | 1 |
 | 2026-12-16 | 1 |
-| 2026-12-18 | 4 |
+| 2026-12-18 | 5 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 9 | 43% |
-| String | 9 | 43% |
-| Hash Table | 5 | 24% |
-| Math | 5 | 24% |
-| Two Pointers | 5 | 24% |
-| Sorting | 4 | 19% |
+| Array | 10 | 45% |
+| String | 9 | 41% |
+| Two Pointers | 6 | 27% |
+| Hash Table | 5 | 23% |
+| Math | 5 | 23% |
+| Sorting | 4 | 18% |
 | Backtracking | 3 | 14% |
-| Linked List | 2 | 10% |
-| Recursion | 2 | 10% |
+| Linked List | 2 | 9% |
+| Recursion | 2 | 9% |
 | Binary Search | 1 | 5% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 9 |
+| [Array](Topics/array/) | 10 |
 | [Backtracking](Topics/backtracking/) | 3 |
 | [Binary Search](Topics/binary-search/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
@@ -60,5 +60,5 @@
 | [Stack](Topics/stack/) | 1 |
 | [String](Topics/string/) | 9 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 5 |
+| [Two Pointers](Topics/two-pointers/) | 6 |
 <!---LeetHub Summary End-->
