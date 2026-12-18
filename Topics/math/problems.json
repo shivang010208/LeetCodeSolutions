@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-16T11:58:51.527Z",
+  "updatedAt": "2026-12-18T07:57:30.551Z",
   "problems": [
     {
       "frontendId": "2",
@@ -104,6 +104,26 @@
           "path": "0013-roman-to-integer/0013-roman-to-integer.py",
           "sha": "35d1193ec77ee9104878ff3a16019c7fbb4114fa",
           "lastSyncedAt": "2026-12-16T11:58:05.233Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "29",
+      "title": "Divide Two Integers",
+      "slug": "divide-two-integers",
+      "problemName": "0029-divide-two-integers",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/divide-two-integers/",
+      "folderPath": "0029-divide-two-integers/",
+      "readmePath": "0029-divide-two-integers/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0029-divide-two-integers.py",
+          "path": "0029-divide-two-integers/0029-divide-two-integers.py",
+          "sha": "fd1cfcb446e3eb886960b24987d6a8dd9c73ee5b",
+          "lastSyncedAt": "2026-12-18T07:57:30.551Z"
         }
       ]
     }
