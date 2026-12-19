@@ -5,13 +5,13 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 25 | 9 | 15 | 1 |
+| 26 | 9 | 16 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 3 days | 8 |
+| 2 days | 3 days | 9 |
 
 | Date | Problems |
 | --- | ---: |
@@ -23,17 +23,18 @@
 | 2026-11-10 | 1 |
 | 2026-12-16 | 1 |
 | 2026-12-18 | 8 |
+| 2026-12-19 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 11 | 44% |
-| String | 10 | 40% |
-| Two Pointers | 8 | 32% |
-| Math | 6 | 24% |
-| Hash Table | 5 | 20% |
-| Sorting | 4 | 16% |
+| Array | 12 | 46% |
+| String | 10 | 38% |
+| Two Pointers | 9 | 35% |
+| Math | 6 | 23% |
+| Hash Table | 5 | 19% |
+| Sorting | 4 | 15% |
 | Backtracking | 3 | 12% |
 | Linked List | 2 | 8% |
 | Recursion | 2 | 8% |
@@ -43,7 +44,7 @@
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 11 |
+| [Array](Topics/array/) | 12 |
 | [Backtracking](Topics/backtracking/) | 3 |
 | [Binary Search](Topics/binary-search/) | 1 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
@@ -64,6 +65,6 @@
 | [String](Topics/string/) | 10 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 8 |
+| [Two Pointers](Topics/two-pointers/) | 9 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
