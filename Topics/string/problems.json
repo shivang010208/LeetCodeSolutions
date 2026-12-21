@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-18T07:39:19.357Z",
+  "updatedAt": "2026-12-21T19:32:15.415Z",
   "problems": [
     {
       "frontendId": "3",
@@ -204,6 +204,26 @@
           "path": "0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.py",
           "sha": "ba59e9712c5c5420a7347cc863cb25aad82f1648",
           "lastSyncedAt": "2026-12-18T07:39:19.357Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "38",
+      "title": "Count and Say",
+      "slug": "count-and-say",
+      "problemName": "0038-count-and-say",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-and-say/",
+      "folderPath": "0038-count-and-say/",
+      "readmePath": "0038-count-and-say/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0038-count-and-say.py",
+          "path": "0038-count-and-say/0038-count-and-say.py",
+          "sha": "bb21a84682aa3d5c35a3cd51d1f2a9a9225863c7",
+          "lastSyncedAt": "2026-12-21T19:32:15.415Z"
         }
       ]
     }
