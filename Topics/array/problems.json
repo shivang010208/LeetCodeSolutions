@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T19:48:52.289Z",
+  "updatedAt": "2026-12-22T10:07:41.849Z",
   "problems": [
     {
       "frontendId": "1",
@@ -284,6 +284,26 @@
           "path": "0039-combination-sum/0039-combination-sum.py",
           "sha": "184bf7c4d69cf3d8251f12d66600b3369c4f8b84",
           "lastSyncedAt": "2026-12-21T19:48:52.289Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "40",
+      "title": "Combination Sum II",
+      "slug": "combination-sum-ii",
+      "problemName": "0040-combination-sum-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/combination-sum-ii/",
+      "folderPath": "0040-combination-sum-ii/",
+      "readmePath": "0040-combination-sum-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0040-combination-sum-ii.py",
+          "path": "0040-combination-sum-ii/0040-combination-sum-ii.py",
+          "sha": "12448484a175695c651a9d355aeb396bcfd40825",
+          "lastSyncedAt": "2026-12-22T10:07:41.849Z"
         }
       ]
     },
