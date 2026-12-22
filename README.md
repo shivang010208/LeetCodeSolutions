@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 32 | 10 | 21 | 1 |
+| 33 | 11 | 21 | 1 |
 
 ## Activity
 
@@ -25,20 +25,20 @@
 | 2026-12-18 | 8 |
 | 2026-12-19 | 1 |
 | 2026-12-21 | 3 |
-| 2026-12-22 | 3 |
+| 2026-12-22 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 17 | 53% |
-| String | 11 | 34% |
-| Two Pointers | 9 | 28% |
-| Math | 6 | 19% |
-| Backtracking | 5 | 16% |
-| Hash Table | 5 | 16% |
-| Binary Search | 4 | 13% |
-| Sorting | 4 | 13% |
+| Array | 17 | 52% |
+| String | 11 | 33% |
+| Two Pointers | 9 | 27% |
+| Math | 6 | 18% |
+| Backtracking | 5 | 15% |
+| Hash Table | 5 | 15% |
+| Binary Search | 4 | 12% |
+| Sorting | 4 | 12% |
 | Linked List | 2 | 6% |
 | Recursion | 2 | 6% |
 
@@ -52,6 +52,7 @@
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
+| [Database](Topics/database/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
