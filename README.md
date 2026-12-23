@@ -5,13 +5,13 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 33 | 11 | 21 | 1 |
+| 34 | 11 | 22 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 3 days | 11 |
+| 3 days | 3 days | 12 |
 
 | Date | Problems |
 | --- | ---: |
@@ -26,30 +26,31 @@
 | 2026-12-19 | 1 |
 | 2026-12-21 | 3 |
 | 2026-12-22 | 4 |
+| 2026-12-23 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 17 | 52% |
-| String | 11 | 33% |
-| Two Pointers | 9 | 27% |
+| Array | 18 | 53% |
+| String | 11 | 32% |
+| Two Pointers | 9 | 26% |
+| Backtracking | 6 | 18% |
 | Math | 6 | 18% |
-| Backtracking | 5 | 15% |
 | Hash Table | 5 | 15% |
 | Binary Search | 4 | 12% |
 | Sorting | 4 | 12% |
+| Bit Manipulation | 2 | 6% |
 | Linked List | 2 | 6% |
-| Recursion | 2 | 6% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 17 |
-| [Backtracking](Topics/backtracking/) | 5 |
+| [Array](Topics/array/) | 18 |
+| [Backtracking](Topics/backtracking/) | 6 |
 | [Binary Search](Topics/binary-search/) | 4 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 1 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 2 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Database](Topics/database/) | 1 |
