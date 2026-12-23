@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 34 | 11 | 22 | 1 |
+| 35 | 11 | 23 | 1 |
 
 ## Activity
 
@@ -26,31 +26,31 @@
 | 2026-12-19 | 1 |
 | 2026-12-21 | 3 |
 | 2026-12-22 | 4 |
-| 2026-12-23 | 1 |
+| 2026-12-23 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 18 | 53% |
-| String | 11 | 32% |
+| Array | 19 | 54% |
+| String | 11 | 31% |
 | Two Pointers | 9 | 26% |
-| Backtracking | 6 | 18% |
-| Math | 6 | 18% |
-| Hash Table | 5 | 15% |
-| Binary Search | 4 | 12% |
-| Sorting | 4 | 12% |
-| Bit Manipulation | 2 | 6% |
+| Backtracking | 7 | 20% |
+| Math | 6 | 17% |
+| Hash Table | 5 | 14% |
+| Binary Search | 4 | 11% |
+| Sorting | 4 | 11% |
+| Bit Manipulation | 3 | 9% |
 | Linked List | 2 | 6% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 18 |
-| [Backtracking](Topics/backtracking/) | 6 |
+| [Array](Topics/array/) | 19 |
+| [Backtracking](Topics/backtracking/) | 7 |
 | [Binary Search](Topics/binary-search/) | 4 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 2 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 3 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Database](Topics/database/) | 1 |
