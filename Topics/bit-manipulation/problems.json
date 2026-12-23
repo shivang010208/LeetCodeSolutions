@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-18T07:57:30.551Z",
+  "updatedAt": "2026-12-23T16:56:03.120Z",
   "problems": [
     {
       "frontendId": "29",
@@ -24,6 +24,26 @@
           "path": "0029-divide-two-integers/0029-divide-two-integers.py",
           "sha": "fd1cfcb446e3eb886960b24987d6a8dd9c73ee5b",
           "lastSyncedAt": "2026-12-18T07:57:30.551Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "78",
+      "title": "Subsets",
+      "slug": "subsets",
+      "problemName": "0078-subsets",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subsets/",
+      "folderPath": "0078-subsets/",
+      "readmePath": "0078-subsets/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0078-subsets.py",
+          "path": "0078-subsets/0078-subsets.py",
+          "sha": "b170d5aec135de262c4fba375264a9a5a2436b72",
+          "lastSyncedAt": "2026-12-23T16:56:03.120Z"
         }
       ]
     }
