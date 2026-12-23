@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-23T17:13:03.402Z",
+  "updatedAt": "2026-12-23T17:47:33.221Z",
   "problems": [
     {
       "frontendId": "29",
@@ -64,6 +64,26 @@
           "path": "0090-subsets-ii/0090-subsets-ii.py",
           "sha": "08f3ec758f8b1246000ba9d9f4f339860363b556",
           "lastSyncedAt": "2026-12-23T17:13:03.402Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "784",
+      "title": "Letter Case Permutation",
+      "slug": "letter-case-permutation",
+      "problemName": "0784-letter-case-permutation",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/letter-case-permutation/",
+      "folderPath": "0784-letter-case-permutation/",
+      "readmePath": "0784-letter-case-permutation/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0784-letter-case-permutation.py",
+          "path": "0784-letter-case-permutation/0784-letter-case-permutation.py",
+          "sha": "2cd08e4500e68bd59f521163b9ba38ec3ccfe5df",
+          "lastSyncedAt": "2026-12-23T17:47:33.221Z"
         }
       ]
     }
