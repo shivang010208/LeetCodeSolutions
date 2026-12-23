@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-23T17:13:03.402Z",
+  "updatedAt": "2026-12-23T17:19:19.623Z",
   "problems": [
     {
       "frontendId": "17",
@@ -112,6 +112,26 @@
           "path": "0047-permutations-ii/0047-permutations-ii.py",
           "sha": "1ee3d328fee7c2b68c8471530165b310071ad649",
           "lastSyncedAt": "2026-12-17T20:48:33.751Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "77",
+      "title": "Combinations",
+      "slug": "combinations",
+      "problemName": "0077-combinations",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/combinations/",
+      "folderPath": "0077-combinations/",
+      "readmePath": "0077-combinations/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0077-combinations.py",
+          "path": "0077-combinations/0077-combinations.py",
+          "sha": "2329bb788b04acf8f16bb339d015dcc1e6a1cd97",
+          "lastSyncedAt": "2026-12-23T17:19:19.623Z"
         }
       ]
     },
