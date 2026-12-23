@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 37 | 11 | 25 | 1 |
+| 38 | 11 | 26 | 1 |
 
 ## Activity
 
@@ -26,21 +26,21 @@
 | 2026-12-19 | 1 |
 | 2026-12-21 | 3 |
 | 2026-12-22 | 4 |
-| 2026-12-23 | 4 |
+| 2026-12-23 | 5 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 20 | 54% |
-| String | 11 | 30% |
-| Backtracking | 9 | 24% |
+| Array | 20 | 53% |
+| String | 12 | 32% |
+| Backtracking | 10 | 26% |
 | Two Pointers | 9 | 24% |
 | Math | 6 | 16% |
-| Hash Table | 5 | 14% |
+| Hash Table | 5 | 13% |
 | Binary Search | 4 | 11% |
+| Bit Manipulation | 4 | 11% |
 | Sorting | 4 | 11% |
-| Bit Manipulation | 3 | 8% |
 | Linked List | 2 | 5% |
 
 ## Topics
@@ -48,9 +48,9 @@
 | Topic | Problems |
 | --- | ---: |
 | [Array](Topics/array/) | 20 |
-| [Backtracking](Topics/backtracking/) | 9 |
+| [Backtracking](Topics/backtracking/) | 10 |
 | [Binary Search](Topics/binary-search/) | 4 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 3 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 4 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Database](Topics/database/) | 1 |
@@ -66,7 +66,7 @@
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 4 |
 | [Stack](Topics/stack/) | 1 |
-| [String](Topics/string/) | 11 |
+| [String](Topics/string/) | 12 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 9 |
