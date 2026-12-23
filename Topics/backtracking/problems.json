@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-23T17:28:38.879Z",
+  "updatedAt": "2026-12-23T17:47:33.221Z",
   "problems": [
     {
       "frontendId": "17",
@@ -192,6 +192,26 @@
           "path": "0216-combination-sum-iii/0216-combination-sum-iii.py",
           "sha": "fd39527c584a49f5f67559e730cbded32765b9fc",
           "lastSyncedAt": "2026-12-23T17:28:38.879Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "784",
+      "title": "Letter Case Permutation",
+      "slug": "letter-case-permutation",
+      "problemName": "0784-letter-case-permutation",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/letter-case-permutation/",
+      "folderPath": "0784-letter-case-permutation/",
+      "readmePath": "0784-letter-case-permutation/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0784-letter-case-permutation.py",
+          "path": "0784-letter-case-permutation/0784-letter-case-permutation.py",
+          "sha": "2cd08e4500e68bd59f521163b9ba38ec3ccfe5df",
+          "lastSyncedAt": "2026-12-23T17:47:33.221Z"
         }
       ]
     }
