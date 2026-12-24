@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-24T19:45:45.601Z",
+  "updatedAt": "2026-12-24T19:46:24.060Z",
   "problems": [
     {
       "frontendId": "2",
@@ -64,6 +64,26 @@
           "path": "0237-delete-node-in-a-linked-list/0237-delete-node-in-a-linked-list.py",
           "sha": "794c88a2e03cf983adddc8b2f0ac53fc4027da4f",
           "lastSyncedAt": "2026-12-24T19:45:45.601Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1721",
+      "title": "Swapping Nodes in a Linked List",
+      "slug": "swapping-nodes-in-a-linked-list",
+      "problemName": "1721-swapping-nodes-in-a-linked-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/swapping-nodes-in-a-linked-list/",
+      "folderPath": "1721-swapping-nodes-in-a-linked-list/",
+      "readmePath": "1721-swapping-nodes-in-a-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "1721-swapping-nodes-in-a-linked-list.py",
+          "path": "1721-swapping-nodes-in-a-linked-list/1721-swapping-nodes-in-a-linked-list.py",
+          "sha": "b10bffc74557bf28b0d301cd56439ea907df1373",
+          "lastSyncedAt": "2026-12-24T19:46:24.060Z"
         }
       ]
     }
