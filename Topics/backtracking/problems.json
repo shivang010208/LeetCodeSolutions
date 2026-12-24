@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-23T17:47:33.221Z",
+  "updatedAt": "2026-12-24T06:45:44.266Z",
   "problems": [
     {
       "frontendId": "17",
@@ -192,6 +192,26 @@
           "path": "0216-combination-sum-iii/0216-combination-sum-iii.py",
           "sha": "fd39527c584a49f5f67559e730cbded32765b9fc",
           "lastSyncedAt": "2026-12-23T17:28:38.879Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "473",
+      "title": "Matchsticks to Square",
+      "slug": "matchsticks-to-square",
+      "problemName": "0473-matchsticks-to-square",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/matchsticks-to-square/",
+      "folderPath": "0473-matchsticks-to-square/",
+      "readmePath": "0473-matchsticks-to-square/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0473-matchsticks-to-square.py",
+          "path": "0473-matchsticks-to-square/0473-matchsticks-to-square.py",
+          "sha": "09e9e3b0dee801c2995558fde77875081a1ba6d1",
+          "lastSyncedAt": "2026-12-24T06:45:44.266Z"
         }
       ]
     },
