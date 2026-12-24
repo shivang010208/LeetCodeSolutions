@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-19T15:15:28.428Z",
+  "updatedAt": "2026-12-24T19:46:24.060Z",
   "problems": [
     {
       "frontendId": "5",
@@ -184,6 +184,26 @@
           "path": "0031-next-permutation/0031-next-permutation.py",
           "sha": "0bf013a263530d098f82182be6781b54b8c4cced",
           "lastSyncedAt": "2026-12-19T15:15:28.428Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1721",
+      "title": "Swapping Nodes in a Linked List",
+      "slug": "swapping-nodes-in-a-linked-list",
+      "problemName": "1721-swapping-nodes-in-a-linked-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/swapping-nodes-in-a-linked-list/",
+      "folderPath": "1721-swapping-nodes-in-a-linked-list/",
+      "readmePath": "1721-swapping-nodes-in-a-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "1721-swapping-nodes-in-a-linked-list.py",
+          "path": "1721-swapping-nodes-in-a-linked-list/1721-swapping-nodes-in-a-linked-list.py",
+          "sha": "b10bffc74557bf28b0d301cd56439ea907df1373",
+          "lastSyncedAt": "2026-12-24T19:46:24.060Z"
         }
       ]
     }
