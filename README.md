@@ -5,13 +5,13 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 39 | 11 | 27 | 1 |
+| 41 | 11 | 29 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 4 days | 4 days | 13 |
+| 5 days | 5 days | 14 |
 
 | Date | Problems |
 | --- | ---: |
@@ -28,21 +28,22 @@
 | 2026-12-22 | 4 |
 | 2026-12-23 | 5 |
 | 2026-12-24 | 1 |
+| 2026-12-25 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 21 | 54% |
-| String | 12 | 31% |
-| Backtracking | 11 | 28% |
-| Two Pointers | 9 | 23% |
+| Array | 21 | 51% |
+| String | 12 | 29% |
+| Backtracking | 11 | 27% |
+| Two Pointers | 10 | 24% |
 | Math | 6 | 15% |
-| Bit Manipulation | 5 | 13% |
-| Hash Table | 5 | 13% |
+| Bit Manipulation | 5 | 12% |
+| Hash Table | 5 | 12% |
 | Binary Search | 4 | 10% |
+| Linked List | 4 | 10% |
 | Sorting | 4 | 10% |
-| Dynamic Programming | 2 | 5% |
 
 ## Topics
 
@@ -61,7 +62,7 @@
 | [Greedy](Topics/greedy/) | 1 |
 | [Hash Table](Topics/hash-table/) | 5 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
-| [Linked List](Topics/linked-list/) | 2 |
+| [Linked List](Topics/linked-list/) | 4 |
 | [Manacher](Topics/manacher/) | 1 |
 | [Math](Topics/math/) | 6 |
 | [Recursion](Topics/recursion/) | 2 |
@@ -71,6 +72,6 @@
 | [String](Topics/string/) | 12 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 9 |
+| [Two Pointers](Topics/two-pointers/) | 10 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
