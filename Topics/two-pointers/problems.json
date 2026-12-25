@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-24T19:47:00.656Z",
+  "updatedAt": "2026-12-25T13:05:46.409Z",
   "problems": [
     {
       "frontendId": "5",
@@ -203,7 +203,7 @@
           "filename": "1721-swapping-nodes-in-a-linked-list.py",
           "path": "1721-swapping-nodes-in-a-linked-list/1721-swapping-nodes-in-a-linked-list.py",
           "sha": "b10bffc74557bf28b0d301cd56439ea907df1373",
-          "lastSyncedAt": "2026-12-24T19:47:00.656Z"
+          "lastSyncedAt": "2026-12-25T13:05:46.409Z"
         }
       ]
     }
