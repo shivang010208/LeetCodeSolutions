@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-25T13:15:07.050Z",
+  "updatedAt": "2026-12-25T13:15:13.191Z",
   "problems": [
     {
       "frontendId": "17",
@@ -131,7 +131,7 @@
           "filename": "0077-combinations.py",
           "path": "0077-combinations/0077-combinations.py",
           "sha": "2329bb788b04acf8f16bb339d015dcc1e6a1cd97",
-          "lastSyncedAt": "2026-12-23T17:19:19.623Z"
+          "lastSyncedAt": "2026-12-25T13:15:13.191Z"
         }
       ]
     },
