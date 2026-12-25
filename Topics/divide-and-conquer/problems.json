@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-25T13:17:22.545Z",
+  "updatedAt": "2026-12-25T17:56:32.227Z",
   "problems": [
     {
       "frontendId": "4",
@@ -24,6 +24,26 @@
           "path": "0004-median-of-two-sorted-arrays/0004-median-of-two-sorted-arrays.py",
           "sha": "c9dfef3cea22d72eb730df5e5ef470888ad8757d",
           "lastSyncedAt": "2026-12-25T13:17:22.545Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "23",
+      "title": "Merge k Sorted Lists",
+      "slug": "merge-k-sorted-lists",
+      "problemName": "0023-merge-k-sorted-lists",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-k-sorted-lists/",
+      "folderPath": "0023-merge-k-sorted-lists/",
+      "readmePath": "0023-merge-k-sorted-lists/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0023-merge-k-sorted-lists.py",
+          "path": "0023-merge-k-sorted-lists/0023-merge-k-sorted-lists.py",
+          "sha": "bfe55fe23a965cd030cdc02f88eac288acf9e529",
+          "lastSyncedAt": "2026-12-25T17:56:32.227Z"
         }
       ]
     }
