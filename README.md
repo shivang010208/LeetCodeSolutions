@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 46 | 13 | 32 | 1 |
+| 47 | 13 | 33 | 1 |
 
 ## Activity
 
@@ -28,18 +28,18 @@
 | 2026-12-22 | 4 |
 | 2026-12-23 | 5 |
 | 2026-12-24 | 1 |
-| 2026-12-25 | 7 |
+| 2026-12-25 | 8 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 21 | 46% |
+| Array | 21 | 45% |
 | String | 12 | 26% |
-| Backtracking | 11 | 24% |
-| Two Pointers | 10 | 22% |
+| Backtracking | 11 | 23% |
+| Two Pointers | 11 | 23% |
+| Linked List | 8 | 17% |
 | Math | 8 | 17% |
-| Linked List | 7 | 15% |
 | Bit Manipulation | 6 | 13% |
 | Hash Table | 5 | 11% |
 | Recursion | 5 | 11% |
