@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 41 | 11 | 29 | 1 |
+| 43 | 11 | 31 | 1 |
 
 ## Activity
 
@@ -28,22 +28,22 @@
 | 2026-12-22 | 4 |
 | 2026-12-23 | 5 |
 | 2026-12-24 | 1 |
-| 2026-12-25 | 2 |
+| 2026-12-25 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 21 | 51% |
-| String | 12 | 29% |
-| Backtracking | 11 | 27% |
-| Two Pointers | 10 | 24% |
-| Math | 6 | 15% |
-| Bit Manipulation | 5 | 12% |
+| Array | 21 | 49% |
+| String | 12 | 28% |
+| Backtracking | 11 | 26% |
+| Two Pointers | 10 | 23% |
+| Math | 8 | 19% |
+| Bit Manipulation | 6 | 14% |
 | Hash Table | 5 | 12% |
-| Binary Search | 4 | 10% |
-| Linked List | 4 | 10% |
-| Sorting | 4 | 10% |
+| Binary Search | 4 | 9% |
+| Linked List | 4 | 9% |
+| Sorting | 4 | 9% |
 
 ## Topics
 
@@ -52,11 +52,14 @@
 | [Array](Topics/array/) | 21 |
 | [Backtracking](Topics/backtracking/) | 11 |
 | [Binary Search](Topics/binary-search/) | 4 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 5 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 6 |
 | [Bitmask](Topics/bitmask/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
+| [Brainteaser](Topics/brainteaser/) | 1 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 1 |
 | [Database](Topics/database/) | 1 |
+| [Depth-First Search](Topics/depth-first-search/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 2 |
 | [Greedy](Topics/greedy/) | 1 |
@@ -64,7 +67,7 @@
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 4 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 6 |
+| [Math](Topics/math/) | 8 |
 | [Recursion](Topics/recursion/) | 2 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 4 |
