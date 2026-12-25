@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-25T13:15:17.345Z",
+  "updatedAt": "2026-12-25T13:15:24.363Z",
   "problems": [
     {
       "frontendId": "17",
@@ -151,7 +151,7 @@
           "filename": "0078-subsets.py",
           "path": "0078-subsets/0078-subsets.py",
           "sha": "b170d5aec135de262c4fba375264a9a5a2436b72",
-          "lastSyncedAt": "2026-12-23T16:56:03.120Z"
+          "lastSyncedAt": "2026-12-25T13:15:24.363Z"
         }
       ]
     },
