@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-25T13:19:12.854Z",
+  "updatedAt": "2026-12-25T13:19:16.707Z",
   "problems": [
     {
       "frontendId": "3",
@@ -23,7 +23,7 @@
           "filename": "0003-longest-substring-without-repeating-characters.py",
           "path": "0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.py",
           "sha": "16fc2ce84bca3b09cbe015e01e754f521460e50e",
-          "lastSyncedAt": "2026-12-16T11:59:16.669Z"
+          "lastSyncedAt": "2026-12-25T13:19:16.707Z"
         }
       ]
     },
