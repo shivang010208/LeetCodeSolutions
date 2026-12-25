@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-25T13:14:44.689Z",
+  "updatedAt": "2026-12-25T13:17:06.486Z",
   "problems": [
     {
       "frontendId": "2",
@@ -43,7 +43,7 @@
           "filename": "0021-merge-two-sorted-lists.py",
           "path": "0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.py",
           "sha": "5fb891ba3626dcf338104bd98ada5588d11628b8",
-          "lastSyncedAt": "2026-12-17T20:01:07.267Z"
+          "lastSyncedAt": "2026-12-25T13:17:06.486Z"
         }
       ]
     },
