@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 44 | 12 | 31 | 1 |
+| 45 | 13 | 31 | 1 |
 
 ## Activity
 
@@ -28,22 +28,22 @@
 | 2026-12-22 | 4 |
 | 2026-12-23 | 5 |
 | 2026-12-24 | 1 |
-| 2026-12-25 | 5 |
+| 2026-12-25 | 6 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 21 | 48% |
+| Array | 21 | 47% |
 | String | 12 | 27% |
-| Backtracking | 11 | 25% |
-| Two Pointers | 10 | 23% |
+| Backtracking | 11 | 24% |
+| Two Pointers | 10 | 22% |
 | Math | 8 | 18% |
-| Bit Manipulation | 6 | 14% |
+| Bit Manipulation | 6 | 13% |
+| Linked List | 6 | 13% |
 | Hash Table | 5 | 11% |
-| Linked List | 5 | 11% |
 | Binary Search | 4 | 9% |
-| Sorting | 4 | 9% |
+| Recursion | 4 | 9% |
 
 ## Topics
 
@@ -65,10 +65,10 @@
 | [Greedy](Topics/greedy/) | 1 |
 | [Hash Table](Topics/hash-table/) | 5 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
-| [Linked List](Topics/linked-list/) | 5 |
+| [Linked List](Topics/linked-list/) | 6 |
 | [Manacher](Topics/manacher/) | 1 |
 | [Math](Topics/math/) | 8 |
-| [Recursion](Topics/recursion/) | 3 |
+| [Recursion](Topics/recursion/) | 4 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 4 |
 | [Stack](Topics/stack/) | 1 |
