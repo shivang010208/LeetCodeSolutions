@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-25T13:15:41.961Z",
+  "updatedAt": "2026-12-25T13:16:51.381Z",
   "problems": [
     {
       "frontendId": "17",
@@ -111,7 +111,7 @@
           "filename": "0047-permutations-ii.py",
           "path": "0047-permutations-ii/0047-permutations-ii.py",
           "sha": "1ee3d328fee7c2b68c8471530165b310071ad649",
-          "lastSyncedAt": "2026-12-17T20:48:33.751Z"
+          "lastSyncedAt": "2026-12-25T13:16:51.381Z"
         }
       ]
     },
