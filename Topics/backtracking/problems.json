@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-25T13:14:58.488Z",
+  "updatedAt": "2026-12-25T13:15:07.050Z",
   "problems": [
     {
       "frontendId": "17",
@@ -191,7 +191,7 @@
           "filename": "0216-combination-sum-iii.py",
           "path": "0216-combination-sum-iii/0216-combination-sum-iii.py",
           "sha": "fd39527c584a49f5f67559e730cbded32765b9fc",
-          "lastSyncedAt": "2026-12-23T17:28:38.879Z"
+          "lastSyncedAt": "2026-12-25T13:15:07.050Z"
         }
       ]
     },
