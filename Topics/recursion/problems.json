@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-25T16:01:31.277Z",
+  "updatedAt": "2026-12-26T07:54:23.846Z",
   "problems": [
     {
       "frontendId": "2",
@@ -64,6 +64,26 @@
           "path": "0024-swap-nodes-in-pairs/0024-swap-nodes-in-pairs.py",
           "sha": "ff76762893f4661f88cd467621572dcdcab1645a",
           "lastSyncedAt": "2026-12-25T16:01:31.277Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "25",
+      "title": "Reverse Nodes in k-Group",
+      "slug": "reverse-nodes-in-k-group",
+      "problemName": "0025-reverse-nodes-in-k-group",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-nodes-in-k-group/",
+      "folderPath": "0025-reverse-nodes-in-k-group/",
+      "readmePath": "0025-reverse-nodes-in-k-group/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0025-reverse-nodes-in-k-group.py",
+          "path": "0025-reverse-nodes-in-k-group/0025-reverse-nodes-in-k-group.py",
+          "sha": "f079b29d1258c668785589559c0dbcfdbf14382b",
+          "lastSyncedAt": "2026-12-26T07:54:23.846Z"
         }
       ]
     },
