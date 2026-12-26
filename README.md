@@ -5,17 +5,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 48 | 13 | 33 | 2 |
+| 49 | 13 | 33 | 3 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 5 days | 5 days | 14 |
+| 6 days | 6 days | 15 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-06-08 | 1 |
 | 2026-10-26 | 3 |
 | 2026-10-27 | 1 |
 | 2026-10-28 | 9 |
@@ -29,20 +28,21 @@
 | 2026-12-23 | 5 |
 | 2026-12-24 | 1 |
 | 2026-12-25 | 9 |
+| 2026-12-26 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 21 | 44% |
-| String | 12 | 25% |
-| Backtracking | 11 | 23% |
-| Two Pointers | 11 | 23% |
-| Linked List | 9 | 19% |
-| Math | 8 | 17% |
-| Bit Manipulation | 6 | 13% |
+| Array | 21 | 43% |
+| String | 12 | 24% |
+| Backtracking | 11 | 22% |
+| Two Pointers | 11 | 22% |
+| Linked List | 10 | 20% |
+| Math | 8 | 16% |
+| Bit Manipulation | 6 | 12% |
+| Recursion | 6 | 12% |
 | Hash Table | 5 | 10% |
-| Recursion | 5 | 10% |
 | Binary Search | 4 | 8% |
 
 ## Topics
@@ -66,11 +66,11 @@
 | [Hash Table](Topics/hash-table/) | 5 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
-| [Linked List](Topics/linked-list/) | 8 |
+| [Linked List](Topics/linked-list/) | 9 |
 | [Manacher](Topics/manacher/) | 1 |
 | [Math](Topics/math/) | 8 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
-| [Recursion](Topics/recursion/) | 5 |
+| [Recursion](Topics/recursion/) | 6 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 4 |
 | [Stack](Topics/stack/) | 1 |
