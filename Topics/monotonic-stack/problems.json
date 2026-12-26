@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "monotonic-stack",
+    "name": "Monotonic Stack",
+    "tagId": "61054"
+  },
+  "updatedAt": "2026-12-26T09:47:12.364Z",
+  "problems": [
+    {
+      "frontendId": "2487",
+      "title": "Remove Nodes From Linked List",
+      "slug": "remove-nodes-from-linked-list",
+      "problemName": "2487-remove-nodes-from-linked-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-nodes-from-linked-list/",
+      "folderPath": "2487-remove-nodes-from-linked-list/",
+      "readmePath": "2487-remove-nodes-from-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "2487-remove-nodes-from-linked-list.py",
+          "path": "2487-remove-nodes-from-linked-list/2487-remove-nodes-from-linked-list.py",
+          "sha": "219d6f1f066e55af0a07c0793ef99c0b76355c31",
+          "lastSyncedAt": "2026-12-26T09:47:12.364Z"
+        }
+      ]
+    }
+  ]
+}
