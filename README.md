@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 49 | 13 | 33 | 3 |
+| 50 | 14 | 33 | 3 |
 
 ## Activity
 
@@ -28,20 +28,20 @@
 | 2026-12-23 | 5 |
 | 2026-12-24 | 1 |
 | 2026-12-25 | 9 |
-| 2026-12-26 | 1 |
+| 2026-12-26 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 21 | 43% |
+| Array | 21 | 42% |
 | String | 12 | 24% |
+| Two Pointers | 12 | 24% |
 | Backtracking | 11 | 22% |
-| Two Pointers | 11 | 22% |
-| Linked List | 10 | 20% |
+| Linked List | 11 | 22% |
 | Math | 8 | 16% |
+| Recursion | 7 | 14% |
 | Bit Manipulation | 6 | 12% |
-| Recursion | 6 | 12% |
 | Hash Table | 5 | 10% |
 | Binary Search | 4 | 8% |
 
@@ -66,18 +66,18 @@
 | [Hash Table](Topics/hash-table/) | 5 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
-| [Linked List](Topics/linked-list/) | 9 |
+| [Linked List](Topics/linked-list/) | 10 |
 | [Manacher](Topics/manacher/) | 1 |
 | [Math](Topics/math/) | 8 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
-| [Recursion](Topics/recursion/) | 6 |
+| [Recursion](Topics/recursion/) | 7 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 4 |
-| [Stack](Topics/stack/) | 1 |
+| [Stack](Topics/stack/) | 2 |
 | [String](Topics/string/) | 12 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 10 |
+| [Two Pointers](Topics/two-pointers/) | 11 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
