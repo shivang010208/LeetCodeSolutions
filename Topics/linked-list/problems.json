@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-26T09:47:12.364Z",
+  "updatedAt": "2026-12-26T11:22:33.895Z",
   "problems": [
     {
       "frontendId": "2",
@@ -244,6 +244,26 @@
           "path": "1721-swapping-nodes-in-a-linked-list/1721-swapping-nodes-in-a-linked-list.py",
           "sha": "b10bffc74557bf28b0d301cd56439ea907df1373",
           "lastSyncedAt": "2026-12-25T13:14:39.120Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2130",
+      "title": "Maximum Twin Sum of a Linked List",
+      "slug": "maximum-twin-sum-of-a-linked-list",
+      "problemName": "2130-maximum-twin-sum-of-a-linked-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/",
+      "folderPath": "2130-maximum-twin-sum-of-a-linked-list/",
+      "readmePath": "2130-maximum-twin-sum-of-a-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "2130-maximum-twin-sum-of-a-linked-list.py",
+          "path": "2130-maximum-twin-sum-of-a-linked-list/2130-maximum-twin-sum-of-a-linked-list.py",
+          "sha": "653732fe5ca7f56594c809d1826dd8563fc8dc01",
+          "lastSyncedAt": "2026-12-26T11:22:33.895Z"
         }
       ]
     },
