@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 50 | 14 | 33 | 3 |
+| 51 | 14 | 34 | 3 |
 
 ## Activity
 
@@ -28,17 +28,17 @@
 | 2026-12-23 | 5 |
 | 2026-12-24 | 1 |
 | 2026-12-25 | 9 |
-| 2026-12-26 | 2 |
+| 2026-12-26 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 21 | 42% |
+| Array | 21 | 41% |
+| Linked List | 12 | 24% |
 | String | 12 | 24% |
 | Two Pointers | 12 | 24% |
 | Backtracking | 11 | 22% |
-| Linked List | 11 | 22% |
 | Math | 8 | 16% |
 | Recursion | 7 | 14% |
 | Bit Manipulation | 6 | 12% |
@@ -66,7 +66,7 @@
 | [Hash Table](Topics/hash-table/) | 5 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
-| [Linked List](Topics/linked-list/) | 10 |
+| [Linked List](Topics/linked-list/) | 11 |
 | [Manacher](Topics/manacher/) | 1 |
 | [Math](Topics/math/) | 8 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
