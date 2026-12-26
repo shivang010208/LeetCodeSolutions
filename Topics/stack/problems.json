@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-25T13:17:12.968Z",
+  "updatedAt": "2026-12-26T07:57:44.423Z",
   "problems": [
     {
       "frontendId": "20",
@@ -24,6 +24,26 @@
           "path": "0020-valid-parentheses/0020-valid-parentheses.py",
           "sha": "77f6d147239d287acbe8573395fce29590f1b66c",
           "lastSyncedAt": "2026-12-25T13:17:12.968Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "234",
+      "title": "Palindrome Linked List",
+      "slug": "palindrome-linked-list",
+      "problemName": "0234-palindrome-linked-list",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/palindrome-linked-list/",
+      "folderPath": "0234-palindrome-linked-list/",
+      "readmePath": "0234-palindrome-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0234-palindrome-linked-list.py",
+          "path": "0234-palindrome-linked-list/0234-palindrome-linked-list.py",
+          "sha": "cc79306608ebd4340e79e41a7a03a8b8935d53d9",
+          "lastSyncedAt": "2026-12-26T07:57:44.423Z"
         }
       ]
     }
