@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-26T07:58:41.646Z",
+  "updatedAt": "2026-12-26T08:06:33.330Z",
   "problems": [
     {
       "frontendId": "2",
@@ -104,6 +104,26 @@
           "path": "0025-reverse-nodes-in-k-group/0025-reverse-nodes-in-k-group.py",
           "sha": "f079b29d1258c668785589559c0dbcfdbf14382b",
           "lastSyncedAt": "2026-12-26T07:54:23.846Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "92",
+      "title": "Reverse Linked List II",
+      "slug": "reverse-linked-list-ii",
+      "problemName": "0092-reverse-linked-list-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-linked-list-ii/",
+      "folderPath": "0092-reverse-linked-list-ii/",
+      "readmePath": "0092-reverse-linked-list-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0092-reverse-linked-list-ii.py",
+          "path": "0092-reverse-linked-list-ii/0092-reverse-linked-list-ii.py",
+          "sha": "0278e460e9f6121441edc07356fc3eb8c3e80894",
+          "lastSyncedAt": "2026-12-26T08:06:33.330Z"
         }
       ]
     },
