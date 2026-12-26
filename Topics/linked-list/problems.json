@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-26T08:33:05.353Z",
+  "updatedAt": "2026-12-26T09:47:12.364Z",
   "problems": [
     {
       "frontendId": "2",
@@ -244,6 +244,26 @@
           "path": "1721-swapping-nodes-in-a-linked-list/1721-swapping-nodes-in-a-linked-list.py",
           "sha": "b10bffc74557bf28b0d301cd56439ea907df1373",
           "lastSyncedAt": "2026-12-25T13:14:39.120Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2487",
+      "title": "Remove Nodes From Linked List",
+      "slug": "remove-nodes-from-linked-list",
+      "problemName": "2487-remove-nodes-from-linked-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-nodes-from-linked-list/",
+      "folderPath": "2487-remove-nodes-from-linked-list/",
+      "readmePath": "2487-remove-nodes-from-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "2487-remove-nodes-from-linked-list.py",
+          "path": "2487-remove-nodes-from-linked-list/2487-remove-nodes-from-linked-list.py",
+          "sha": "219d6f1f066e55af0a07c0793ef99c0b76355c31",
+          "lastSyncedAt": "2026-12-26T09:47:12.364Z"
         }
       ]
     }
