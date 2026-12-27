@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-26T11:33:05.652Z",
+  "updatedAt": "2026-12-27T16:35:10.807Z",
   "problems": [
     {
       "frontendId": "2",
@@ -184,6 +184,26 @@
           "path": "2816-double-a-number-represented-as-a-linked-list/2816-double-a-number-represented-as-a-linked-list.py",
           "sha": "ecf6a5954caafadcb3aa1814ed804860faea2952",
           "lastSyncedAt": "2026-12-26T11:33:05.652Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3894",
+      "title": "Traffic Signal Color",
+      "slug": "traffic-signal-color",
+      "problemName": "3894-traffic-signal-color",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/traffic-signal-color/",
+      "folderPath": "3894-traffic-signal-color/",
+      "readmePath": "3894-traffic-signal-color/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "3894-traffic-signal-color.py",
+          "path": "3894-traffic-signal-color/3894-traffic-signal-color.py",
+          "sha": "02ae796546e5f056571bee04fa427e580bf8e323",
+          "lastSyncedAt": "2026-12-27T16:35:10.807Z"
         }
       ]
     }
