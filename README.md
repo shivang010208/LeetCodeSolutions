@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 57 | 16 | 37 | 4 |
+| 58 | 17 | 37 | 4 |
 
 ## Activity
 
@@ -28,28 +28,28 @@
 | 2026-12-25 | 9 |
 | 2026-12-26 | 7 |
 | 2026-12-27 | 1 |
-| 2026-12-28 | 1 |
+| 2026-12-28 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 21 | 37% |
+| Array | 22 | 38% |
 | Linked List | 16 | 28% |
-| String | 14 | 25% |
-| Two Pointers | 14 | 25% |
+| String | 14 | 24% |
+| Two Pointers | 14 | 24% |
 | Backtracking | 11 | 19% |
-| Math | 10 | 18% |
+| Math | 10 | 17% |
 | Recursion | 8 | 14% |
-| Bit Manipulation | 6 | 11% |
-| Stack | 6 | 11% |
-| Hash Table | 5 | 9% |
+| Bit Manipulation | 6 | 10% |
+| Hash Table | 6 | 10% |
+| Stack | 6 | 10% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 21 |
+| [Array](Topics/array/) | 22 |
 | [Backtracking](Topics/backtracking/) | 11 |
 | [Binary Search](Topics/binary-search/) | 4 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 6 |
@@ -63,7 +63,7 @@
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 3 |
 | [Greedy](Topics/greedy/) | 1 |
-| [Hash Table](Topics/hash-table/) | 5 |
+| [Hash Table](Topics/hash-table/) | 6 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 15 |
@@ -74,7 +74,7 @@
 | [Recursion](Topics/recursion/) | 8 |
 | [Simulation](Topics/simulation/) | 1 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
-| [Sorting](Topics/sorting/) | 4 |
+| [Sorting](Topics/sorting/) | 5 |
 | [Stack](Topics/stack/) | 6 |
 | [String](Topics/string/) | 14 |
 | [String Matching](Topics/string-matching/) | 1 |
