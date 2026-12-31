@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 61 | 19 | 38 | 4 |
+| 62 | 20 | 38 | 4 |
 
 ## Activity
 
@@ -28,28 +28,28 @@
 | 2026-12-28 | 2 |
 | 2026-12-29 | 1 |
 | 2026-12-30 | 1 |
-| 2026-12-31 | 1 |
+| 2026-12-31 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 22 | 36% |
+| Array | 23 | 37% |
 | Linked List | 16 | 26% |
-| String | 15 | 25% |
+| String | 15 | 24% |
 | Two Pointers | 14 | 23% |
 | Backtracking | 11 | 18% |
 | Math | 10 | 16% |
 | Recursion | 8 | 13% |
+| Hash Table | 7 | 11% |
 | Bit Manipulation | 6 | 10% |
-| Hash Table | 6 | 10% |
-| Stack | 6 | 10% |
+| Sorting | 6 | 10% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 22 |
+| [Array](Topics/array/) | 23 |
 | [Backtracking](Topics/backtracking/) | 11 |
 | [Binary Search](Topics/binary-search/) | 4 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 6 |
@@ -64,7 +64,7 @@
 | [Dynamic Programming](Topics/dynamic-programming/) | 3 |
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
-| [Hash Table](Topics/hash-table/) | 6 |
+| [Hash Table](Topics/hash-table/) | 7 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 15 |
@@ -73,9 +73,9 @@
 | [Merge Sort](Topics/merge-sort/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
 | [Recursion](Topics/recursion/) | 8 |
-| [Simulation](Topics/simulation/) | 1 |
+| [Simulation](Topics/simulation/) | 2 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
-| [Sorting](Topics/sorting/) | 5 |
+| [Sorting](Topics/sorting/) | 6 |
 | [Stack](Topics/stack/) | 6 |
 | [String](Topics/string/) | 15 |
 | [String Matching](Topics/string-matching/) | 1 |
