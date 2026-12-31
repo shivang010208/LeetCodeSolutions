@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-27T16:35:10.807Z",
+  "updatedAt": "2026-12-31T08:22:58.588Z",
   "problems": [
     {
       "frontendId": "2",
@@ -124,6 +124,26 @@
           "path": "0029-divide-two-integers/0029-divide-two-integers.py",
           "sha": "fd1cfcb446e3eb886960b24987d6a8dd9c73ee5b",
           "lastSyncedAt": "2026-12-25T13:16:16.011Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "50",
+      "title": "Pow(x, n)",
+      "slug": "powx-n",
+      "problemName": "0050-powx-n",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/powx-n/",
+      "folderPath": "0050-powx-n/",
+      "readmePath": "0050-powx-n/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0050-powx-n.py",
+          "path": "0050-powx-n/0050-powx-n.py",
+          "sha": "315914303bef719873b297c6245270a2c65a154d",
+          "lastSyncedAt": "2026-12-31T08:22:58.588Z"
         }
       ]
     },
