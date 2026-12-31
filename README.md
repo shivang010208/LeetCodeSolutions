@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 62 | 20 | 38 | 4 |
+| 63 | 20 | 39 | 4 |
 
 ## Activity
 
@@ -28,19 +28,19 @@
 | 2026-12-28 | 2 |
 | 2026-12-29 | 1 |
 | 2026-12-30 | 1 |
-| 2026-12-31 | 2 |
+| 2026-12-31 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 23 | 37% |
-| Linked List | 16 | 26% |
+| Linked List | 16 | 25% |
 | String | 15 | 24% |
-| Two Pointers | 14 | 23% |
-| Backtracking | 11 | 18% |
-| Math | 10 | 16% |
-| Recursion | 8 | 13% |
+| Two Pointers | 14 | 22% |
+| Backtracking | 11 | 17% |
+| Math | 11 | 17% |
+| Recursion | 9 | 14% |
 | Hash Table | 7 | 11% |
 | Bit Manipulation | 6 | 10% |
 | Sorting | 6 | 10% |
@@ -69,10 +69,10 @@
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 15 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 10 |
+| [Math](Topics/math/) | 11 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
-| [Recursion](Topics/recursion/) | 8 |
+| [Recursion](Topics/recursion/) | 9 |
 | [Simulation](Topics/simulation/) | 2 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 6 |
