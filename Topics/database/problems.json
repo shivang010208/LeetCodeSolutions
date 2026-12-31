@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-30T17:16:34.183Z",
+  "updatedAt": "2026-12-31T21:12:01.390Z",
   "problems": [
     {
       "frontendId": "175",
@@ -44,6 +44,26 @@
           "path": "0176-second-highest-salary/0176-second-highest-salary.sql",
           "sha": "39e2d2bf0d6e29019ce0461494d156ae2aa60417",
           "lastSyncedAt": "2026-12-30T17:16:34.183Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "178",
+      "title": "Rank Scores",
+      "slug": "rank-scores",
+      "problemName": "0178-rank-scores",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rank-scores/",
+      "folderPath": "0178-rank-scores/",
+      "readmePath": "0178-rank-scores/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0178-rank-scores.sql",
+          "path": "0178-rank-scores/0178-rank-scores.sql",
+          "sha": "ef4ddf330f91250a0a6c0666aef9a90495ae813e",
+          "lastSyncedAt": "2026-12-31T21:12:01.390Z"
         }
       ]
     }
