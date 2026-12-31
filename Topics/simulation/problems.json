@@ -5,8 +5,28 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-27T16:35:10.807Z",
+  "updatedAt": "2026-12-31T07:34:41.565Z",
   "problems": [
+    {
+      "frontendId": "3842",
+      "title": "Toggle Light Bulbs",
+      "slug": "toggle-light-bulbs",
+      "problemName": "3842-toggle-light-bulbs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/toggle-light-bulbs/",
+      "folderPath": "3842-toggle-light-bulbs/",
+      "readmePath": "3842-toggle-light-bulbs/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "3842-toggle-light-bulbs.py",
+          "path": "3842-toggle-light-bulbs/3842-toggle-light-bulbs.py",
+          "sha": "042e560f1366bcfb22eeff66ccf462644342af07",
+          "lastSyncedAt": "2026-12-31T07:34:41.565Z"
+        }
+      ]
+    },
     {
       "frontendId": "3894",
       "title": "Traffic Signal Color",
