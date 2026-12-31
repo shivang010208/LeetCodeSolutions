@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-31T21:35:31.439Z",
+  "updatedAt": "2026-12-31T21:47:52.689Z",
   "problems": [
     {
       "frontendId": "175",
@@ -144,6 +144,26 @@
           "path": "0184-department-highest-salary/0184-department-highest-salary.sql",
           "sha": "d5d6c31f4cd25a6b573b2114ca4997a55da2bfdf",
           "lastSyncedAt": "2026-12-31T21:35:31.439Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "196",
+      "title": "Delete Duplicate Emails",
+      "slug": "delete-duplicate-emails",
+      "problemName": "0196-delete-duplicate-emails",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/delete-duplicate-emails/",
+      "folderPath": "0196-delete-duplicate-emails/",
+      "readmePath": "0196-delete-duplicate-emails/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0196-delete-duplicate-emails.sql",
+          "path": "0196-delete-duplicate-emails/0196-delete-duplicate-emails.sql",
+          "sha": "e3f55bd516d9b27e695445ec2a3ef91b2db963c8",
+          "lastSyncedAt": "2026-12-31T21:47:52.689Z"
         }
       ]
     }
