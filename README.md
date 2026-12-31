@@ -5,17 +5,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 63 | 20 | 39 | 4 |
+| 64 | 20 | 40 | 4 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 11 days | 11 days | 20 |
+| 12 days | 12 days | 21 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-16 | 1 |
 | 2026-12-18 | 8 |
 | 2026-12-19 | 1 |
 | 2026-12-21 | 3 |
@@ -29,21 +28,22 @@
 | 2026-12-29 | 1 |
 | 2026-12-30 | 1 |
 | 2026-12-31 | 3 |
+| 2027-01-01 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 23 | 37% |
+| Array | 23 | 36% |
 | Linked List | 16 | 25% |
-| String | 15 | 24% |
+| String | 15 | 23% |
 | Two Pointers | 14 | 22% |
 | Backtracking | 11 | 17% |
 | Math | 11 | 17% |
 | Recursion | 9 | 14% |
 | Hash Table | 7 | 11% |
-| Bit Manipulation | 6 | 10% |
-| Sorting | 6 | 10% |
+| Bit Manipulation | 6 | 9% |
+| Sorting | 6 | 9% |
 
 ## Topics
 
@@ -58,7 +58,7 @@
 | [Bracket Sequences](Topics/bracket-sequences/) | 2 |
 | [Brainteaser](Topics/brainteaser/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 1 |
-| [Database](Topics/database/) | 2 |
+| [Database](Topics/database/) | 3 |
 | [Depth-First Search](Topics/depth-first-search/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 3 |
