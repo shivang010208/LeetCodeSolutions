@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 67 | 23 | 40 | 4 |
+| 68 | 23 | 41 | 4 |
 
 ## Activity
 
@@ -28,7 +28,7 @@
 | 2026-12-29 | 1 |
 | 2026-12-30 | 1 |
 | 2026-12-31 | 3 |
-| 2027-01-01 | 4 |
+| 2027-01-01 | 5 |
 
 ## Top Tags
 
@@ -41,9 +41,9 @@
 | Backtracking | 11 | 16% |
 | Math | 11 | 16% |
 | Recursion | 9 | 13% |
+| Database | 7 | 10% |
 | Hash Table | 7 | 10% |
 | Bit Manipulation | 6 | 9% |
-| Database | 6 | 9% |
 
 ## Topics
 
@@ -58,7 +58,7 @@
 | [Bracket Sequences](Topics/bracket-sequences/) | 2 |
 | [Brainteaser](Topics/brainteaser/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 1 |
-| [Database](Topics/database/) | 6 |
+| [Database](Topics/database/) | 7 |
 | [Depth-First Search](Topics/depth-first-search/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 3 |
