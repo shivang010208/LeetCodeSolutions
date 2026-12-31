@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-31T21:26:30.472Z",
+  "updatedAt": "2026-12-31T21:35:31.439Z",
   "problems": [
     {
       "frontendId": "175",
@@ -124,6 +124,26 @@
           "path": "0183-customers-who-never-order/0183-customers-who-never-order.sql",
           "sha": "86477eeec6b09c6c67f74e410e02208eb56750a6",
           "lastSyncedAt": "2026-12-31T21:26:30.472Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "184",
+      "title": "Department Highest Salary",
+      "slug": "department-highest-salary",
+      "problemName": "0184-department-highest-salary",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/department-highest-salary/",
+      "folderPath": "0184-department-highest-salary/",
+      "readmePath": "0184-department-highest-salary/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0184-department-highest-salary.sql",
+          "path": "0184-department-highest-salary/0184-department-highest-salary.sql",
+          "sha": "d5d6c31f4cd25a6b573b2114ca4997a55da2bfdf",
+          "lastSyncedAt": "2026-12-31T21:35:31.439Z"
         }
       ]
     }
