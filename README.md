@@ -5,17 +5,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 60 | 18 | 38 | 4 |
+| 61 | 19 | 38 | 4 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 10 days | 10 days | 19 |
+| 11 days | 11 days | 20 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-10 | 1 |
 | 2026-12-16 | 1 |
 | 2026-12-18 | 8 |
 | 2026-12-19 | 1 |
@@ -29,17 +28,18 @@
 | 2026-12-28 | 2 |
 | 2026-12-29 | 1 |
 | 2026-12-30 | 1 |
+| 2026-12-31 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 22 | 37% |
-| Linked List | 16 | 27% |
+| Array | 22 | 36% |
+| Linked List | 16 | 26% |
 | String | 15 | 25% |
 | Two Pointers | 14 | 23% |
 | Backtracking | 11 | 18% |
-| Math | 10 | 17% |
+| Math | 10 | 16% |
 | Recursion | 8 | 13% |
 | Bit Manipulation | 6 | 10% |
 | Hash Table | 6 | 10% |
@@ -62,6 +62,7 @@
 | [Depth-First Search](Topics/depth-first-search/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 3 |
+| [Graph Theory](Topics/graph/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
 | [Hash Table](Topics/hash-table/) | 6 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
