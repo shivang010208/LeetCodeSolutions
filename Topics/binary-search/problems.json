@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-25T13:17:22.545Z",
+  "updatedAt": "2027-01-01T17:06:33.792Z",
   "problems": [
     {
       "frontendId": "4",
@@ -84,6 +84,26 @@
           "path": "0035-search-insert-position/0035-search-insert-position.py",
           "sha": "e94ca729843c89181372426a38b548eb7524d8ff",
           "lastSyncedAt": "2026-12-25T13:15:52.787Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "278",
+      "title": "First Bad Version",
+      "slug": "first-bad-version",
+      "problemName": "0278-first-bad-version",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/first-bad-version/",
+      "folderPath": "0278-first-bad-version/",
+      "readmePath": "0278-first-bad-version/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0278-first-bad-version.py",
+          "path": "0278-first-bad-version/0278-first-bad-version.py",
+          "sha": "8db1cafde52fdf2282dc537af0ceaded2f27ae41",
+          "lastSyncedAt": "2027-01-01T17:06:33.792Z"
         }
       ]
     }
