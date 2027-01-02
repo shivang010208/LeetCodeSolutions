@@ -5,17 +5,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 71 | 26 | 41 | 4 |
+| 74 | 28 | 42 | 4 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 12 days | 12 days | 21 |
+| 13 days | 13 days | 22 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-18 | 8 |
 | 2026-12-19 | 1 |
 | 2026-12-21 | 3 |
 | 2026-12-22 | 4 |
@@ -28,21 +27,22 @@
 | 2026-12-29 | 1 |
 | 2026-12-30 | 1 |
 | 2026-12-31 | 3 |
-| 2027-01-01 | 8 |
+| 2027-01-01 | 9 |
+| 2027-01-02 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 23 | 32% |
-| Linked List | 16 | 23% |
-| String | 15 | 21% |
-| Two Pointers | 14 | 20% |
+| Array | 23 | 31% |
+| Linked List | 16 | 22% |
+| String | 16 | 22% |
+| Two Pointers | 14 | 19% |
 | Backtracking | 11 | 15% |
+| Database | 11 | 15% |
 | Math | 11 | 15% |
-| Database | 10 | 14% |
-| Recursion | 9 | 13% |
-| Hash Table | 7 | 10% |
+| Recursion | 9 | 12% |
+| Hash Table | 8 | 11% |
 | Bit Manipulation | 6 | 8% |
 
 ## Topics
@@ -51,21 +51,22 @@
 | --- | ---: |
 | [Array](Topics/array/) | 23 |
 | [Backtracking](Topics/backtracking/) | 11 |
-| [Binary Search](Topics/binary-search/) | 4 |
+| [Binary Search](Topics/binary-search/) | 5 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 6 |
 | [Bitmask](Topics/bitmask/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 2 |
 | [Brainteaser](Topics/brainteaser/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 1 |
-| [Database](Topics/database/) | 10 |
+| [Database](Topics/database/) | 11 |
 | [Depth-First Search](Topics/depth-first-search/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 3 |
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
-| [Hash Table](Topics/hash-table/) | 7 |
+| [Hash Table](Topics/hash-table/) | 8 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
+| [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 15 |
 | [Manacher](Topics/manacher/) | 1 |
@@ -77,7 +78,7 @@
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 6 |
 | [Stack](Topics/stack/) | 6 |
-| [String](Topics/string/) | 15 |
+| [String](Topics/string/) | 16 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
 | [Trie](Topics/trie/) | 1 |
