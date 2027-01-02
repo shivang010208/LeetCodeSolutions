@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2027-01-02T16:57:55.357Z",
+  "updatedAt": "2027-01-02T17:14:18.008Z",
   "problems": [
     {
       "frontendId": "175",
@@ -304,6 +304,26 @@
           "path": "0602-friend-requests-ii-who-has-the-most-friends/0602-friend-requests-ii-who-has-the-most-friends.sql",
           "sha": "64d77a19a31f8a00e8c4aeeb17eba9f6521318ba",
           "lastSyncedAt": "2027-01-02T16:57:55.357Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "607",
+      "title": "Sales Person",
+      "slug": "sales-person",
+      "problemName": "0607-sales-person",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sales-person/",
+      "folderPath": "0607-sales-person/",
+      "readmePath": "0607-sales-person/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0607-sales-person.sql",
+          "path": "0607-sales-person/0607-sales-person.sql",
+          "sha": "ab8601a2a5d22dc3c0770bbf833e123676d24eef",
+          "lastSyncedAt": "2027-01-02T17:14:18.008Z"
         }
       ]
     }
