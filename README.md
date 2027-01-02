@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 79 | 31 | 44 | 4 |
+| 80 | 32 | 44 | 4 |
 
 ## Activity
 
@@ -28,14 +28,14 @@
 | 2026-12-30 | 1 |
 | 2026-12-31 | 3 |
 | 2027-01-01 | 9 |
-| 2027-01-02 | 7 |
+| 2027-01-02 | 8 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 23 | 29% |
-| Database | 16 | 20% |
+| Database | 17 | 21% |
 | Linked List | 16 | 20% |
 | String | 16 | 20% |
 | Two Pointers | 14 | 18% |
@@ -58,7 +58,7 @@
 | [Bracket Sequences](Topics/bracket-sequences/) | 2 |
 | [Brainteaser](Topics/brainteaser/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 1 |
-| [Database](Topics/database/) | 16 |
+| [Database](Topics/database/) | 17 |
 | [Depth-First Search](Topics/depth-first-search/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 3 |
