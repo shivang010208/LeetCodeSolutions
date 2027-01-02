@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-31T22:01:27.883Z",
+  "updatedAt": "2027-01-02T16:22:51.017Z",
   "problems": [
     {
       "frontendId": "175",
@@ -64,6 +64,26 @@
           "path": "0178-rank-scores/0178-rank-scores.sql",
           "sha": "ef4ddf330f91250a0a6c0666aef9a90495ae813e",
           "lastSyncedAt": "2026-12-31T21:12:01.390Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "180",
+      "title": "Consecutive Numbers",
+      "slug": "consecutive-numbers",
+      "problemName": "0180-consecutive-numbers",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/consecutive-numbers/",
+      "folderPath": "0180-consecutive-numbers/",
+      "readmePath": "0180-consecutive-numbers/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0180-consecutive-numbers.sql",
+          "path": "0180-consecutive-numbers/0180-consecutive-numbers.sql",
+          "sha": "b028e5a670d8fe06811c9cb8716c41e4861d9f24",
+          "lastSyncedAt": "2027-01-02T16:22:51.017Z"
         }
       ]
     },
