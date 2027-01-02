@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 74 | 28 | 42 | 4 |
+| 75 | 29 | 42 | 4 |
 
 ## Activity
 
@@ -28,18 +28,18 @@
 | 2026-12-30 | 1 |
 | 2026-12-31 | 3 |
 | 2027-01-01 | 9 |
-| 2027-01-02 | 2 |
+| 2027-01-02 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 23 | 31% |
-| Linked List | 16 | 22% |
-| String | 16 | 22% |
+| Linked List | 16 | 21% |
+| String | 16 | 21% |
 | Two Pointers | 14 | 19% |
+| Database | 12 | 16% |
 | Backtracking | 11 | 15% |
-| Database | 11 | 15% |
 | Math | 11 | 15% |
 | Recursion | 9 | 12% |
 | Hash Table | 8 | 11% |
@@ -58,7 +58,7 @@
 | [Bracket Sequences](Topics/bracket-sequences/) | 2 |
 | [Brainteaser](Topics/brainteaser/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 1 |
-| [Database](Topics/database/) | 11 |
+| [Database](Topics/database/) | 12 |
 | [Depth-First Search](Topics/depth-first-search/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 3 |
